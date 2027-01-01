@@ -1,3 +1,24 @@
+# Student Grade Tracker
+
+A Java console application that manages student scores.
+
+## Features
+
+- Add student names and scores
+- Calculate average scores
+- Find highest and lowest scores
+- Display a grade report
+
+## How to Run
+
+Compile the program:
+
+`javac StudentGradeTracker.java`
+
+Run the program:
+
+`java StudentGradeTracker`
+ 
  ## My Test Results
 
 I tested the Student Grade Tracker in PowerShell using two students.
